@@ -93,6 +93,24 @@
       .reveal { opacity: 1; transform: none; transition: none; }
     }
   </style>
+  <!-- Google Ads: contact-link conversion tracking -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18257326162"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18257326162');
+    document.addEventListener('click', function (event) {
+      const link = event.target.closest('a[href]');
+      if (!link) return;
+      const href = link.getAttribute('href') || '';
+      const destination = /^tel:/i.test(href)
+        ? 'AW-18257326162/k6A0CJOFh8UdENLg4oFE'
+        : /^https?:\/\/(?:www\.)?(?:t\.me|telegram\.me)\//i.test(href)
+          ? 'AW-18257326162/z-w-CJaFh8UdENLg4oFE' : null;
+      if (destination) gtag('event', 'conversion', {send_to: destination});
+    });
+  </script>
 </head>
 <body class="bg-mist font-sans text-slate-900 antialiased">
   <section class="relative isolate overflow-hidden bg-violet text-white">
